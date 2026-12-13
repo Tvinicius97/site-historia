@@ -1,0 +1,12 @@
+name: Manter Supabase ativo
+on:
+  schedule:
+    - cron: '17 12 * * *'   # todo dia, às 9h17 de Brasília
+  workflow_dispatch:        # permite rodar manualmente
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: >
+          curl --fail "https://clnbzehatqpcgjdaghbx.supabase.co/rest/v1/assuntos?select=id&limit=1"
+          -H "apikey: sb_publishable_MOzDnLex8nn0dOvMnTQw4A_uQQBi6aI"
