@@ -10,3 +10,6 @@ h2 { margin-top: 2em; border-bottom: 2px solid var(--ouro); padding-bottom: 4px;
 a { color: var(--lapis); text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 3px; }
 li { margin-bottom: 6px; }
+figure { margin: 24px 0; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: 0.85rem; }
