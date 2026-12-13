@@ -6,7 +6,11 @@ Site gratuito de apoio aos estudos, com assuntos de História para o ENEM e conc
 
 ## Sobre o projeto
 
-A primeira versão era feita com uma página HTML para cada assunto. Na reforma, o conteúdo passou para um banco de dados, e uma única página exibe qualquer assunto. A versão original está na tag `versao-1`.
+A ideia do Site-História surgiu durante minha preparação para o ENEM. Enquanto estudava, percebi que muitas informações estavam espalhadas por diferentes sites e materiais, com assuntos frequentemente ramificados e desconectados. Isso dificultava a concentração, a organização dos estudos e a compreensão de como os conteúdos se relacionavam.
+
+A partir dessa experiência, surgiu a proposta de criar um site que reunisse diversos assuntos em um só lugar, organizados de maneira clara e conectada, facilitando a busca por informações e tornando o aprendizado mais acessível.
+
+O objetivo é ajudar estudantes e pessoas interessadas em aprender, oferecendo um espaço onde possam explorar diferentes temas, encontrar conteúdos relacionados e construir conhecimento sem precisar navegar por inúmeras fontes separadas.
 
 ## Funcionalidades
 
