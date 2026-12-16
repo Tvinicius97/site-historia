@@ -18,7 +18,6 @@ O objetivo é ajudar estudantes e pessoas interessadas em aprender, oferecendo u
 - Cadastro de assuntos pelo painel do Supabase, sem alterar o código
 - Campo `publicado`, para revisar o texto antes de ir ao ar
 - Layout adaptado ao celular
-- Consulta diária automática, para reduzir o risco de pausa do banco
 
 ## Tecnologias
 
